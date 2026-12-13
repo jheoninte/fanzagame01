@@ -87,7 +87,20 @@ for (const p of used) {
 }
 fs.mkdirSync(path.join(DIST, 'assets'), { recursive: true });
 Object.keys(files).forEach(k => files[k].sort());
-fs.writeFileSync(path.join(DIST, 'assets', 'manifest.json'), JSON.stringify({ version, files, placeholders: {} }));
+const audio = {};
+const AUD_DIR = path.join(SRC_ASSETS, 'audio');
+if (fs.existsSync(AUD_DIR)) for (const f of fs.readdirSync(AUD_DIR)) {
+  const ext = path.extname(f).toLowerCase(), key = path.basename(f, ext);
+  if (!['.mp3', '.ogg', '.wav', '.m4a'].includes(ext)) continue;
+  if (!Core.AUDIO.some(x => x.key === key)) { warns.push('未定義の音声名のため除外: audio/' + f); continue; }
+  fs.mkdirSync(path.join(DIST, 'assets', 'audio'), { recursive: true });
+  fs.copyFileSync(path.join(AUD_DIR, f), path.join(DIST, 'assets', 'audio', f));
+  totalBytes += fs.statSync(path.join(AUD_DIR, f)).size; audio[key] = 'audio/' + f;
+  if (fs.statSync(path.join(AUD_DIR, f)).size > BIG) warns.push('巨大ファイル: audio/' + f);
+}
+const missBgm = Core.AUDIO.filter(x => x.kind === 'BGM' && !audio[x.key]);
+if (missBgm.length) warns.push('BGM 未配置 ' + missBgm.length + ' 件 (無音になります): ' + missBgm.map(x => x.key).join(', '));
+fs.writeFileSync(path.join(DIST, 'assets', 'manifest.json'), JSON.stringify({ version, files, placeholders: {}, audio }));
 
 // ---- 3. 公開物の自己検査
 const distFiles = [];

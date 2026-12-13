@@ -54,6 +54,9 @@ node serve.js dist                           # 生成物をローカルで動作
 キャラ追加は `CHARS` にオブジェクトを足すだけ (`mods` でクセを表現)。イベントは `chars:['id']` でキャラ限定、`minLove` / `minWeek` / `cond` で出現条件を付けられます。
 `{n}` はキャラの呼び名に置換されます。
 
+## 音声 (BGM / 効果音)
+`assets/audio/` に決まったファイル名 (`bgm_title.mp3` など) で置いて `node tools/assets.js`。一覧と Suno プロンプトは `assets/audio/README.md`。無ければ BGM は無音、効果音は内蔵の合成音。公開ビルドにも自動で含まれます。
+
 ## 素材スロット
 画像・動画を「スロットkey.拡張子」の名前で `assets/` 以下の**好きなフォルダ**に置き、次を実行するだけで差し込まれます。
 ```

@@ -558,6 +558,31 @@
     return L;
   }
 
-  return { listSlots, CFG, MODES, modeOf, CHARS, CHAR_IDS, ABILITIES, ABIL_KEYS, RANKS, rankOf, TANK_TIERS, tankTier, tankLiveBonus, burstChance, INTENS, CARDS, STARTER_CARDS,
+  // 音声 (assets/audio/<key>.mp3|ogg|wav|m4a)。BGM は任意 (無ければ無音)、SE は任意 (無ければ内蔵の合成音)
+  const AUDIO = [
+    { key: 'bgm_title', kind: 'BGM', label: 'タイトル / キャラ選択' },
+    { key: 'bgm_main', kind: 'BGM', label: '育成パート (通常週)' },
+    { key: 'bgm_event', kind: 'BGM', label: 'イベント発生中' },
+    { key: 'bgm_live', kind: 'BGM', label: 'ライブ本番' },
+    { key: 'bgm_ending_good', kind: 'BGM', label: 'エンディング (伝説/二人三脚/卒業)' },
+    { key: 'bgm_ending_sad', kind: 'BGM', label: 'エンディング (中途/燃え尽き)' },
+    { key: 'bgm_main_hype', kind: 'BGM', label: '育成パート (ライブ直前の週)' },
+    { key: 'bgm_live_final', kind: 'BGM', label: 'ライブ本番 (最終 / 大舞台)' },
+    { key: 'bgm_burst', kind: 'BGM', label: '炎上発生' },
+    { key: 'bgm_main_kotoha', kind: 'BGM', label: '育成パート (ことは)' },
+    { key: 'bgm_main_ren', kind: 'BGM', label: '育成パート (れん)' },
+    { key: 'bgm_main_mio', kind: 'BGM', label: '育成パート (みお)' },
+    { key: 'bgm_main_chisato', kind: 'BGM', label: '育成パート (ちさと)' },
+    { key: 'sfx_tap', kind: 'SE', label: 'ボタン' },
+    { key: 'sfx_open', kind: 'SE', label: 'ウィンドウ表示' },
+    { key: 'sfx_ok', kind: 'SE', label: '決定 / 成功' },
+    { key: 'sfx_great', kind: 'SE', label: '大成功' },
+    { key: 'sfx_fail', kind: 'SE', label: '失敗 / 炎上' },
+    { key: 'sfx_live', kind: 'SE', label: 'ライブ結果' },
+    { key: 'sfx_select', kind: 'SE', label: '選択 (コマンド/キャラ/タブ)' },
+    { key: 'sfx_start', kind: 'SE', label: 'ゲーム開始' },
+    { key: 'sfx_burst', kind: 'SE', label: '炎上' }
+  ];
+  return { AUDIO, listSlots, CFG, MODES, modeOf, CHARS, CHAR_IDS, ABILITIES, ABIL_KEYS, RANKS, rankOf, TANK_TIERS, tankTier, tankLiveBonus, burstChance, INTENS, CARDS, STARTER_CARDS,
     COMMANDS, EVENTS, newGame, preview, act, drawEvent, chooseEvent, finishWeek, condition, cardFromEnding, isUnlocked, fmt, rand, snapshot, diff };
 });

@@ -71,10 +71,17 @@ for (const s of slots) {
 }
 
 // 3. manifest
-const manifest = { generated: new Date().toISOString(), files, placeholders };
+const AUD = new Set(['.mp3', '.ogg', '.wav', '.m4a']);
+const audio = {};
+const AUD_DIR = path.join(ROOT, 'audio');
+if (fs.existsSync(AUD_DIR)) for (const f of fs.readdirSync(AUD_DIR)) { const ext = path.extname(f).toLowerCase(); if (AUD.has(ext)) audio[path.basename(f, ext)] = 'audio/' + f; }
+const manifest = { generated: new Date().toISOString(), files, placeholders, audio };
 fs.writeFileSync(path.join(ROOT, 'manifest.json'), JSON.stringify(manifest, null, 1));
 
 // 4. レポート
+console.log('\n音声 (assets/audio/): ' + Core.AUDIO.filter(x => audio[x.key]).length + ' / ' + Core.AUDIO.length);
+Core.AUDIO.forEach(x => console.log('  ' + (audio[x.key] ? '✔' : (x.kind === 'BGM' ? '✘' : '◐')) + ' ' + x.key + '  ' + x.label));
+Object.keys(audio).filter(k => !Core.AUDIO.some(x => x.key === k)).forEach(k => console.log('  ? 未定義の名前: ' + audio[k]));
 const groups = {};
 slots.forEach(s => (groups[s.group] = groups[s.group] || []).push(s));
 let have = 0;
