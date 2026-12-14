@@ -539,6 +539,10 @@
   // key = assets/ 以下の任意フォルダに置くファイル名 (拡張子なし)。png/webp/jpg/svg/gif = 画像、mp4/webm = 動画。
   const ENDING_IDS = ['legend', 'duo', 'graduate', 'midway', 'burnout'];
   const ENDING_NAMES = { legend: '伝説の卒業', duo: '二人三脚', graduate: '卒業', midway: '途中卒業', burnout: '燃え尽き' };
+  function sceneAssetKeys(key, charId) {
+    const prefix = { afterparty_accept: 'scene_afterparty_', event_afterparty: 'scene_afterparty_prompt_', late_night_accept: 'scene_late_night_', event_late_night: 'scene_late_night_prompt_', promise_accept: 'scene_promise_', event_promise: 'scene_promise_prompt_', event_fan_art: 'scene_fan_art_', event_rainy_day: 'scene_rainy_day_', event_sleepy: 'scene_sleepy_', event_anti_comment: 'scene_anti_comment_', event_junior_advice: 'scene_junior_advice_', event_slump: 'scene_slump_' }[key];
+    return prefix && CHAR_IDS.includes(charId) ? [prefix + charId, key] : [key];
+  }
   function listSlots() {
     const L = [];
     const add = (key, group, label, ratio) => L.push({ key, group, label, ratio: ratio || '16:9' });
@@ -550,6 +554,18 @@
     });
     EVENTS.forEach(e => add('event_' + e.id, 'イベント絵 (任意)', e.title.replace(/{n}/g, 'キャラ') + (e.chars ? ' [' + e.chars.map(c => CHARS[c].short).join(',') + ']' : '')));
     EVENTS.forEach(e => e.choices.forEach(c => { if (c.slot) add(c.slot, '特別演出', e.title.replace(/{n}/g, 'キャラ') + ' ─ ' + c.tag); }));
+    CHAR_IDS.forEach(id => add('scene_afterparty_' + id, '特別演出', CHARS[id].name + ' / 打ち上げ (任意)'));
+    CHAR_IDS.forEach(id => add('scene_afterparty_prompt_' + id, 'イベント絵 (任意)', CHARS[id].name + ' / 打ち上げの誘い'));
+    CHAR_IDS.forEach(id => add('scene_late_night_' + id, '特別演出', CHARS[id].name + ' / 深夜の相談 (任意)'));
+    CHAR_IDS.forEach(id => add('scene_late_night_prompt_' + id, 'イベント絵 (任意)', CHARS[id].name + ' / 深夜の相談'));
+    CHAR_IDS.forEach(id => add('scene_promise_' + id, '特別演出', CHARS[id].name + ' / 約束 (任意)'));
+    CHAR_IDS.forEach(id => add('scene_promise_prompt_' + id, 'イベント絵 (任意)', CHARS[id].name + ' / 約束の問いかけ'));
+    CHAR_IDS.forEach(id => add('scene_fan_art_' + id, 'イベント絵 (任意)', CHARS[id].name + ' / ファンアート'));
+    CHAR_IDS.forEach(id => add('scene_rainy_day_' + id, 'イベント絵 (任意)', CHARS[id].name + ' / 雨の日の帰り道'));
+    CHAR_IDS.forEach(id => add('scene_sleepy_' + id, 'イベント絵 (任意)', CHARS[id].name + ' / 体調不良のサイン'));
+    CHAR_IDS.forEach(id => add('scene_anti_comment_' + id, 'イベント絵 (任意)', CHARS[id].name + ' / アンチコメント'));
+    CHAR_IDS.forEach(id => add('scene_junior_advice_' + id, 'イベント絵 (任意)', CHARS[id].name + ' / 後輩からの相談'));
+    CHAR_IDS.forEach(id => add('scene_slump_' + id, 'イベント絵 (任意)', CHARS[id].name + ' / マンネリの壁'));
     MODES.long.liveWeeks.forEach(w => {
       const a = MODES.short.stageNames[w], b = MODES.long.stageNames[w];
       add('live_' + w, 'ライブ演出 (任意)', (a && a !== b ? a + ' / ' : '') + b + ' (' + w + '週目)');
@@ -583,6 +599,6 @@
     { key: 'sfx_start', kind: 'SE', label: 'ゲーム開始' },
     { key: 'sfx_burst', kind: 'SE', label: '炎上' }
   ];
-  return { AUDIO, listSlots, CFG, MODES, modeOf, CHARS, CHAR_IDS, ABILITIES, ABIL_KEYS, RANKS, rankOf, TANK_TIERS, tankTier, tankLiveBonus, burstChance, INTENS, CARDS, STARTER_CARDS,
+  return { AUDIO, listSlots, sceneAssetKeys, CFG, MODES, modeOf, CHARS, CHAR_IDS, ABILITIES, ABIL_KEYS, RANKS, rankOf, TANK_TIERS, tankTier, tankLiveBonus, burstChance, INTENS, CARDS, STARTER_CARDS,
     COMMANDS, EVENTS, newGame, preview, act, drawEvent, chooseEvent, finishWeek, condition, cardFromEnding, isUnlocked, fmt, rand, snapshot, diff };
 });

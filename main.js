@@ -162,7 +162,7 @@
   function slotHTML(key, opts) {
     if (!key) return '';
     const optional = !!(opts && opts.optional);
-    const a = resolveAsset([key]);
+    const a = resolveAsset(C.sceneAssetKeys(key, S && S.charId));
     const cap = AS.debug ? `<div class="cap">${key}</div>` : '';
     if (!a) {
       if (optional || PROD) return '';

@@ -1,85 +1,374 @@
 {
- "generated": "2026-11-24T10:27:57.800Z",
+ "generated": "2026-12-14T23:32:01.209Z",
  "files": {
+  "afterparty_accept": [
+   "afterparty_accept.jpg"
+  ],
+  "event_accident": [
+   "event_accident.jpg"
+  ],
+  "event_afterparty": [
+   "event_afterparty.jpg"
+  ],
+  "event_anti_comment": [
+   "event_anti_comment.jpg"
+  ],
+  "event_birthday": [
+   "event_birthday.jpg"
+  ],
+  "event_chisato_collab": [
+   "event_chisato_collab.jpg"
+  ],
+  "event_chisato_viral": [
+   "event_chisato_viral.jpg"
+  ],
+  "event_clip_viral": [
+   "event_clip_viral.jpg"
+  ],
+  "event_collab_invite": [
+   "event_collab_invite.jpg"
+  ],
+  "event_fan_art": [
+   "event_fan_art.jpg"
+  ],
+  "event_fan_dm": [
+   "event_fan_dm.jpg"
+  ],
+  "event_fan_meeting": [
+   "event_fan_meeting.jpg"
+  ],
+  "event_gear_trouble": [
+   "event_gear_trouble.jpg"
+  ],
+  "event_junior_advice": [
+   "event_junior_advice.jpg"
+  ],
+  "event_late_night": [
+   "event_late_night.jpg"
+  ],
+  "event_mio_awkward": [
+   "event_mio_awkward.jpg"
+  ],
+  "event_mio_tourney": [
+   "event_mio_tourney.jpg"
+  ],
+  "event_promise": [
+   "event_promise.jpg"
+  ],
+  "event_rainy_day": [
+   "event_rainy_day.jpg"
+  ],
+  "event_ren_cover": [
+   "event_ren_cover.jpg"
+  ],
+  "event_ren_fright": [
+   "event_ren_fright.jpg"
+  ],
+  "event_rival": [
+   "event_rival.jpg"
+  ],
+  "event_sleepy": [
+   "event_sleepy.jpg"
+  ],
+  "event_slump": [
+   "event_slump.jpg"
+  ],
+  "event_sns_flame": [
+   "event_sns_flame.jpg"
+  ],
+  "event_sponsor": [
+   "event_sponsor.jpg"
+  ],
+  "event_superchat": [
+   "event_superchat.jpg"
+  ],
+  "event_tour_offer": [
+   "event_tour_offer.jpg"
+  ],
+  "late_night_accept": [
+   "late_night_accept.jpg"
+  ],
+  "live_12": [
+   "live_12.jpg"
+  ],
+  "live_16": [
+   "live_16.jpg"
+  ],
+  "live_20": [
+   "live_20.jpg"
+  ],
+  "live_24": [
+   "live_24.jpg"
+  ],
+  "live_4": [
+   "live_4.jpg"
+  ],
+  "live_8": [
+   "live_8.jpg"
+  ],
+  "afterparty_accept_kotoha": [
+   "portraits/afterparty_accept_kotoha.png"
+  ],
+  "afterparty_accept_mio": [
+   "portraits/afterparty_accept_mio.jpg"
+  ],
+  "ending_chisato_burnout": [
+   "portraits/ending_chisato_burnout.jpg"
+  ],
+  "ending_chisato_duo": [
+   "portraits/ending_chisato_duo.jpg"
+  ],
+  "ending_chisato_graduate": [
+   "portraits/ending_chisato_graduate.jpg"
+  ],
+  "ending_chisato_legend": [
+   "portraits/ending_chisato_legend.jpg"
+  ],
+  "ending_chisato_midway": [
+   "portraits/ending_chisato_midway.jpg"
+  ],
+  "ending_kotoha_burnout": [
+   "portraits/ending_kotoha_burnout.jpg"
+  ],
+  "ending_kotoha_duo": [
+   "portraits/ending_kotoha_duo.jpg"
+  ],
+  "ending_kotoha_graduate": [
+   "portraits/ending_kotoha_graduate.jpg"
+  ],
+  "ending_kotoha_legend": [
+   "portraits/ending_kotoha_legend.jpg"
+  ],
+  "ending_kotoha_midway": [
+   "portraits/ending_kotoha_midway.jpg"
+  ],
+  "ending_mio_burnout": [
+   "portraits/ending_mio_burnout.jpg"
+  ],
+  "ending_mio_duo": [
+   "portraits/ending_mio_duo.jpg"
+  ],
+  "ending_mio_graduate": [
+   "portraits/ending_mio_graduate.jpg"
+  ],
+  "ending_mio_legend": [
+   "portraits/ending_mio_legend.jpg"
+  ],
+  "ending_mio_midway": [
+   "portraits/ending_mio_midway.jpg"
+  ],
+  "ending_ren_burnout": [
+   "portraits/ending_ren_burnout.jpg"
+  ],
+  "ending_ren_duo": [
+   "portraits/ending_ren_duo.jpg"
+  ],
+  "ending_ren_graduate": [
+   "portraits/ending_ren_graduate.jpg"
+  ],
+  "ending_ren_legend": [
+   "portraits/ending_ren_legend.jpg"
+  ],
+  "ending_ren_midway": [
+   "portraits/ending_ren_midway.jpg"
+  ],
+  "late_night_accept_kotoha": [
+   "portraits/late_night_accept_kotoha.png"
+  ],
+  "late_night_accept_mio": [
+   "portraits/late_night_accept_mio.jpg"
+  ],
   "portrait_chisato": [
    "portraits/portrait_chisato.png"
+  ],
+  "portrait_chisato_bad": [
+   "portraits/portrait_chisato_bad.jpg"
+  ],
+  "portrait_chisato_good": [
+   "portraits/portrait_chisato_good.jpg"
   ],
   "portrait_kotoha": [
    "portraits/portrait_kotoha.jpg"
   ],
+  "portrait_kotoha_bad": [
+   "portraits/portrait_kotoha_bad.jpg"
+  ],
+  "portrait_kotoha_good": [
+   "portraits/portrait_kotoha_good.jpg"
+  ],
   "portrait_mio": [
    "portraits/portrait_mio.png"
   ],
+  "portrait_mio_bad": [
+   "portraits/portrait_mio_bad.jpg"
+  ],
+  "portrait_mio_good": [
+   "portraits/portrait_mio_good.jpg"
+  ],
   "portrait_ren": [
    "portraits/portrait_ren.png"
+  ],
+  "portrait_ren_bad": [
+   "portraits/portrait_ren_bad.jpg"
+  ],
+  "portrait_ren_good": [
+   "portraits/portrait_ren_good.jpg"
+  ],
+  "promise_accept_kotoha": [
+   "portraits/promise_accept_kotoha.png"
+  ],
+  "promise_accept_mio": [
+   "portraits/promise_accept_mio.jpg"
+  ],
+  "promise_accept": [
+   "promise_accept.jpg"
+  ],
+  "scene_afterparty_chisato": [
+   "scene_afterparty_chisato.jpg"
+  ],
+  "scene_afterparty_kotoha": [
+   "scene_afterparty_kotoha.jpg"
+  ],
+  "scene_afterparty_mio": [
+   "scene_afterparty_mio.jpg"
+  ],
+  "scene_afterparty_prompt_chisato": [
+   "scene_afterparty_prompt_chisato.jpg"
+  ],
+  "scene_afterparty_prompt_kotoha": [
+   "scene_afterparty_prompt_kotoha.jpg"
+  ],
+  "scene_afterparty_prompt_mio": [
+   "scene_afterparty_prompt_mio.jpg"
+  ],
+  "scene_afterparty_prompt_ren": [
+   "scene_afterparty_prompt_ren.jpg"
+  ],
+  "scene_afterparty_ren": [
+   "scene_afterparty_ren.jpg"
+  ],
+  "scene_anti_comment_chisato": [
+   "scene_anti_comment_chisato.jpg"
+  ],
+  "scene_anti_comment_kotoha": [
+   "scene_anti_comment_kotoha.jpg"
+  ],
+  "scene_anti_comment_mio": [
+   "scene_anti_comment_mio.jpg"
+  ],
+  "scene_anti_comment_ren": [
+   "scene_anti_comment_ren.jpg"
+  ],
+  "scene_fan_art_chisato": [
+   "scene_fan_art_chisato.jpg"
+  ],
+  "scene_fan_art_kotoha": [
+   "scene_fan_art_kotoha.jpg"
+  ],
+  "scene_fan_art_mio": [
+   "scene_fan_art_mio.jpg"
+  ],
+  "scene_fan_art_ren": [
+   "scene_fan_art_ren.jpg"
+  ],
+  "scene_junior_advice_chisato": [
+   "scene_junior_advice_chisato.jpg"
+  ],
+  "scene_junior_advice_kotoha": [
+   "scene_junior_advice_kotoha.jpg"
+  ],
+  "scene_junior_advice_mio": [
+   "scene_junior_advice_mio.jpg"
+  ],
+  "scene_junior_advice_ren": [
+   "scene_junior_advice_ren.jpg"
+  ],
+  "scene_late_night_chisato": [
+   "scene_late_night_chisato.jpg"
+  ],
+  "scene_late_night_kotoha": [
+   "scene_late_night_kotoha.jpg"
+  ],
+  "scene_late_night_mio": [
+   "scene_late_night_mio.jpg"
+  ],
+  "scene_late_night_prompt_chisato": [
+   "scene_late_night_prompt_chisato.jpg"
+  ],
+  "scene_late_night_prompt_kotoha": [
+   "scene_late_night_prompt_kotoha.jpg"
+  ],
+  "scene_late_night_prompt_mio": [
+   "scene_late_night_prompt_mio.jpg"
+  ],
+  "scene_late_night_prompt_ren": [
+   "scene_late_night_prompt_ren.jpg"
+  ],
+  "scene_late_night_ren": [
+   "scene_late_night_ren.jpg"
+  ],
+  "scene_promise_chisato": [
+   "scene_promise_chisato.jpg"
+  ],
+  "scene_promise_kotoha": [
+   "scene_promise_kotoha.jpg"
+  ],
+  "scene_promise_mio": [
+   "scene_promise_mio.jpg"
+  ],
+  "scene_promise_prompt_chisato": [
+   "scene_promise_prompt_chisato.jpg"
+  ],
+  "scene_promise_prompt_kotoha": [
+   "scene_promise_prompt_kotoha.jpg"
+  ],
+  "scene_promise_prompt_mio": [
+   "scene_promise_prompt_mio.jpg"
+  ],
+  "scene_promise_prompt_ren": [
+   "scene_promise_prompt_ren.jpg"
+  ],
+  "scene_promise_ren": [
+   "scene_promise_ren.jpg"
+  ],
+  "scene_rainy_day_chisato": [
+   "scene_rainy_day_chisato.jpg"
+  ],
+  "scene_rainy_day_kotoha": [
+   "scene_rainy_day_kotoha.jpg"
+  ],
+  "scene_rainy_day_mio": [
+   "scene_rainy_day_mio.jpg"
+  ],
+  "scene_rainy_day_ren": [
+   "scene_rainy_day_ren.jpg"
+  ],
+  "scene_sleepy_chisato": [
+   "scene_sleepy_chisato.jpg"
+  ],
+  "scene_sleepy_kotoha": [
+   "scene_sleepy_kotoha.jpg"
+  ],
+  "scene_sleepy_mio": [
+   "scene_sleepy_mio.jpg"
+  ],
+  "scene_sleepy_ren": [
+   "scene_sleepy_ren.jpg"
+  ],
+  "scene_slump_chisato": [
+   "scene_slump_chisato.jpg"
+  ],
+  "scene_slump_kotoha": [
+   "scene_slump_kotoha.jpg"
+  ],
+  "scene_slump_mio": [
+   "scene_slump_mio.jpg"
+  ],
+  "scene_slump_ren": [
+   "scene_slump_ren.jpg"
   ]
  },
- "placeholders": {
-  "portrait_kotoha_good": "_placeholder/portrait_kotoha_good.svg",
-  "portrait_kotoha_bad": "_placeholder/portrait_kotoha_bad.svg",
-  "portrait_ren_good": "_placeholder/portrait_ren_good.svg",
-  "portrait_ren_bad": "_placeholder/portrait_ren_bad.svg",
-  "portrait_mio_good": "_placeholder/portrait_mio_good.svg",
-  "portrait_mio_bad": "_placeholder/portrait_mio_bad.svg",
-  "portrait_chisato_good": "_placeholder/portrait_chisato_good.svg",
-  "portrait_chisato_bad": "_placeholder/portrait_chisato_bad.svg",
-  "event_collab_invite": "_placeholder/event_collab_invite.svg",
-  "event_fan_dm": "_placeholder/event_fan_dm.svg",
-  "event_gear_trouble": "_placeholder/event_gear_trouble.svg",
-  "event_superchat": "_placeholder/event_superchat.svg",
-  "event_clip_viral": "_placeholder/event_clip_viral.svg",
-  "event_afterparty": "_placeholder/event_afterparty.svg",
-  "event_anti_comment": "_placeholder/event_anti_comment.svg",
-  "event_sleepy": "_placeholder/event_sleepy.svg",
-  "event_sponsor": "_placeholder/event_sponsor.svg",
-  "event_accident": "_placeholder/event_accident.svg",
-  "event_rival": "_placeholder/event_rival.svg",
-  "event_fan_meeting": "_placeholder/event_fan_meeting.svg",
-  "event_birthday": "_placeholder/event_birthday.svg",
-  "event_fan_art": "_placeholder/event_fan_art.svg",
-  "event_sns_flame": "_placeholder/event_sns_flame.svg",
-  "event_rainy_day": "_placeholder/event_rainy_day.svg",
-  "event_late_night": "_placeholder/event_late_night.svg",
-  "event_promise": "_placeholder/event_promise.svg",
-  "event_slump": "_placeholder/event_slump.svg",
-  "event_tour_offer": "_placeholder/event_tour_offer.svg",
-  "event_junior_advice": "_placeholder/event_junior_advice.svg",
-  "event_ren_cover": "_placeholder/event_ren_cover.svg",
-  "event_ren_fright": "_placeholder/event_ren_fright.svg",
-  "event_mio_tourney": "_placeholder/event_mio_tourney.svg",
-  "event_mio_awkward": "_placeholder/event_mio_awkward.svg",
-  "event_chisato_collab": "_placeholder/event_chisato_collab.svg",
-  "event_chisato_viral": "_placeholder/event_chisato_viral.svg",
-  "afterparty_accept": "_placeholder/afterparty_accept.svg",
-  "late_night_accept": "_placeholder/late_night_accept.svg",
-  "promise_accept": "_placeholder/promise_accept.svg",
-  "live_4": "_placeholder/live_4.svg",
-  "live_8": "_placeholder/live_8.svg",
-  "live_12": "_placeholder/live_12.svg",
-  "live_16": "_placeholder/live_16.svg",
-  "live_20": "_placeholder/live_20.svg",
-  "live_24": "_placeholder/live_24.svg",
-  "ending_kotoha_legend": "_placeholder/ending_kotoha_legend.svg",
-  "ending_kotoha_duo": "_placeholder/ending_kotoha_duo.svg",
-  "ending_kotoha_graduate": "_placeholder/ending_kotoha_graduate.svg",
-  "ending_kotoha_midway": "_placeholder/ending_kotoha_midway.svg",
-  "ending_kotoha_burnout": "_placeholder/ending_kotoha_burnout.svg",
-  "ending_ren_legend": "_placeholder/ending_ren_legend.svg",
-  "ending_ren_duo": "_placeholder/ending_ren_duo.svg",
-  "ending_ren_graduate": "_placeholder/ending_ren_graduate.svg",
-  "ending_ren_midway": "_placeholder/ending_ren_midway.svg",
-  "ending_ren_burnout": "_placeholder/ending_ren_burnout.svg",
-  "ending_mio_legend": "_placeholder/ending_mio_legend.svg",
-  "ending_mio_duo": "_placeholder/ending_mio_duo.svg",
-  "ending_mio_graduate": "_placeholder/ending_mio_graduate.svg",
-  "ending_mio_midway": "_placeholder/ending_mio_midway.svg",
-  "ending_mio_burnout": "_placeholder/ending_mio_burnout.svg",
-  "ending_chisato_legend": "_placeholder/ending_chisato_legend.svg",
-  "ending_chisato_duo": "_placeholder/ending_chisato_duo.svg",
-  "ending_chisato_graduate": "_placeholder/ending_chisato_graduate.svg",
-  "ending_chisato_midway": "_placeholder/ending_chisato_midway.svg",
-  "ending_chisato_burnout": "_placeholder/ending_chisato_burnout.svg"
- },
+ "placeholders": {},
  "audio": {
   "bgm_burst": "audio/bgm_burst.mp3",
   "bgm_ending_good": "audio/bgm_ending_good.mp3",

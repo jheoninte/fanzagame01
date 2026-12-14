@@ -69,8 +69,8 @@ fs.writeFileSync(path.join(DIST, 'game.js'), `/* build ${version} ${stamp} */\n$
 
 // index.html (公開用に書き換え)
 let html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
-const tags = '<script src="core.js"></script>\n<script src="main.js"></script>';
-if (!html.includes(tags)) errors.push('index.html のスクリプトタグが想定と違います (build.js を更新してください)');
+const tags = /<script src="core\.js"><\/script>\r?\n<script src="main\.js"><\/script>/;
+if (!tags.test(html)) errors.push('index.html のスクリプトタグが想定と違います (build.js を更新してください)');
 html = html.replace(tags, `<script>window.PROD=true;window.BUILD=${JSON.stringify(version + ' ' + stamp)};</script>\n<script src="game.js"></script>`);
 html = html.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="robots" content="noindex,nofollow">\n<meta name="rating" content="adult">\n<meta name="referrer" content="no-referrer">');
 html = html.replace('<title>配信者育成 MVP</title>', '<title>配信者育成</title>');
